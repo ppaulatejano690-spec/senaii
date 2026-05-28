@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SESI - Serviço Social da Indústria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <h2>SE<span>SI</span></h2>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#servicos">Serviços & Cursos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Pelo Futuro do Trabalho</h1>
+            <p>Educação de excelência, saúde e segurança para a indústria e para você.</p>
+            <a href="#servicos" class="btn">Conheça Nossos Cursos</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container section">
+        <div class="sobre-grid">
+            <div class="sobre-text">
+                <h2>O que é o SESI?</h2>
+                <p>O Serviço Social da Indústria (SESI) trabalha ativamente para melhorar a qualidade de vida dos trabalhadores da indústria e de seus dependentes, além de oferecer soluções em educação básica, continuada e segurança no trabalho para empresas.</p>
+                <p>Com foco em inovação e tecnologia, preparamos jovens e adultos para os desafios do mercado moderno.</p>
+            </div>
+            <div class="sobre-img">
+                <div class="image-placeholder">Estrutura SESI</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="bg-light section">
+        <div class="container">
+            <h2 class="section-title">Nossos Pilares</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <i class="fa-solid fa-graduation-cap card-icon"></i>
+                    <h3>Educação</h3>
+                    <p>Ensino Fundamental, Médio e a famosa Educação de Jovens e Adultos (EJA) voltada ao mercado.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-heart-pulse card-icon"></i>
+                    <h3>Saúde e Segurança</h3>
+                    <p>Programas personalizados para empresas garantirem a qualidade de vida e segurança de seus colaboradores.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-flask card-icon"></i>
+                    <h3>Cultura e Lazer</h3>
+                    <p>Estímulo à criatividade e bem-estar através de eventos culturais, esportes e atividades de lazer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="container section">
+        <h2 class="section-title">Fale Conosco</h2>
+        <div class="contato-wrapper">
+            <form id="form-contato" class="contact-form">
+                <input type="text" id="nome" placeholder="Seu Nome completo" required>
+                <input type="email" id="email" placeholder="Seu E-mail" required>
+                <textarea id="mensagem" rows="5" placeholder="Como podemos ajudar?" required></textarea>
+                <button type="submit" class="btn">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SESI - Modelo Conceitual para Web Design. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
